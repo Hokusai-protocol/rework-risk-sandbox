@@ -18,3 +18,6 @@ DEFAULT_4 = 40
 
 
 DEFAULT_5 = 50
+
+
+DEFAULT_6 = 60
