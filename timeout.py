@@ -3,3 +3,6 @@ def parse_timeout(value):
     if value is None:
         return 30
     return max(1, int(value))
+
+
+DEFAULT_1 = 10
