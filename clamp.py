@@ -4,3 +4,7 @@ def clamp(value, low, high):
 
 def is_clamped(value, low, high):
     return clamp(value, low, high) == value
+
+
+def clamp_unit(value):
+    return clamp(value, 0, 1)
