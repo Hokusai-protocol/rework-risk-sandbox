@@ -6,3 +6,6 @@ def parse_timeout(value):
 
 
 DEFAULT_1 = 10
+
+
+DEFAULT_2 = 20
