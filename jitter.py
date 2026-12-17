@@ -1,2 +1,6 @@
 def jitter(delay, factor):
     return delay * (1 + factor)
+
+
+def no_jitter(delay):
+    return delay
