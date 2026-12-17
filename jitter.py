@@ -4,3 +4,7 @@ def jitter(delay, factor):
 
 def no_jitter(delay):
     return delay
+
+
+def half_jitter(delay):
+    return delay / 2
