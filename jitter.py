@@ -8,3 +8,7 @@ def no_jitter(delay):
 
 def half_jitter(delay):
     return delay / 2
+
+
+def double_jitter(delay):
+    return delay * 2
