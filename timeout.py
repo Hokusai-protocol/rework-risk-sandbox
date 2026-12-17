@@ -9,3 +9,6 @@ DEFAULT_1 = 10
 
 
 DEFAULT_2 = 20
+
+
+DEFAULT_3 = 30
