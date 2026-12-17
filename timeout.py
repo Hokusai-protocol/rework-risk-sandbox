@@ -12,3 +12,6 @@ DEFAULT_2 = 20
 
 
 DEFAULT_3 = 30
+
+
+DEFAULT_4 = 40
