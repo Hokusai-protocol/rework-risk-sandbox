@@ -8,3 +8,7 @@ def is_clamped(value, low, high):
 
 def clamp_unit(value):
     return clamp(value, 0, 1)
+
+
+def clamp_percent(value):
+    return clamp(value, 0, 100)
