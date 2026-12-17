@@ -12,3 +12,7 @@ def clamp_unit(value):
 
 def clamp_percent(value):
     return clamp(value, 0, 100)
+
+
+def clamp_byte(value):
+    return clamp(value, 0, 255)
