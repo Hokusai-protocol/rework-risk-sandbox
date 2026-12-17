@@ -1,0 +1,5 @@
+def parse_timeout(value):
+    """Return a timeout in seconds, defaulting to 30."""
+    if value is None:
+        return 30
+    return max(1, int(value))
