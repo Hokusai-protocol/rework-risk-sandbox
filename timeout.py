@@ -21,3 +21,6 @@ DEFAULT_5 = 50
 
 
 DEFAULT_6 = 60
+
+
+DEFAULT_7 = 70
